@@ -175,7 +175,7 @@ The AI maintains a conversational, encouraging tone that:
 ## 👥 Contact Information
 
 **Submission Details:**
-- **Prepared by**: Saketh Jangala
+- **Prepared by**: Jangala Saketh
 - **Task**: Python Screening Task 2 - AI Debugging Assistant Prompt
 - **Submission Email**: pythonsupport@fossee.in
 - **Date**: September 2025
